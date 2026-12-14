@@ -1,0 +1,13 @@
+input("Parity-last bit=0 even,last bit=1 odd. Press Enter")
+for n in [2,3,4,5,8,9]:
+    if n&1:
+        print("  ",n,"->  odd")
+    else:
+        print("  ",n,"->  even")
+n=int(input("Enter a number(try 13 or 7): "))
+input("Count the 1s-watch bits drop off. Press Enter")
+t=n
+while t>0:
+    print("  binary:",bin(t)[2:],"  last bit:",t & 1)
+    t>>=1
+print("  total 1s in",n,"=",bin(n).count('1'))
